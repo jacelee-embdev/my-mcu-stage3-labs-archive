@@ -28,6 +28,7 @@
 | 008 | [STM32H757XIH6 TIM1 更新中断实验](008_TIM1_Update_Interrupt/README_zh.md) | CM7 每 50 ms 响应一次 TIM1 更新中断，翻转绿灯并通过 USART1 输出日志，主循环通过 KEY0 控制蓝灯。 |
 | 009 | [STM32H757XIH6 ADC1 电压测量实验](009_ADC1_Voltage_Measurement/README_zh.md) | CM7 启动时通过 ADC1 对 PA1 进行一次转换，将结果换算为电压并通过 USART1 定时输出。 |
 | 010 | [STM32H757XIH6 独立看门狗超时复位实验](010_IWDG_Timeout_Reset/README_zh.md) | CM7 故意延迟刷新 IWDG1 以触发超时复位，并通过 USART1 输出运行和重启日志。 |
+| 011 | [STM32H757XIH6 RTC 日历与串口输出实验](011_RTC_Calendar_UART_Logging/README_zh.md) | CM7 初始化 RTC 日历，读取并转换 BCD 日期、时间和星期，约每 3 秒通过 USART1 输出。 |
 
 ## 使用说明
 

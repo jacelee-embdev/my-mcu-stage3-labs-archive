@@ -30,6 +30,7 @@
 | 010 | [STM32H757XIH6 独立看门狗超时复位实验](010_IWDG_Timeout_Reset/README_zh.md) | CM7 故意延迟刷新 IWDG1 以触发超时复位，并通过 USART1 输出运行和重启日志。 |
 | 011 | [STM32H757XIH6 RTC 日历与串口输出实验](011_RTC_Calendar_UART_Logging/README_zh.md) | CM7 初始化 RTC 日历，读取并转换 BCD 日期、时间和星期，约每 3 秒通过 USART1 输出。 |
 | 012 | [STM32H757XIH6 I2C4 BL24C16F EEPROM 读写实验](012_I2C4_BL24C16F_EEPROM_Read_Write/README_zh.md) | CM7 启动时通过 I2C4 向 BL24C16F EEPROM 写入四个字节，读回比对并通过 USART1 报告结果。 |
+| 013 | [STM32H757XIH6 QSPI NOR Flash 读写校验实验](013_QSPI_NOR_Flash_Read_Write_Verify/README_zh.md) | CM7 通过 QUADSPI 识别外部 NOR Flash，在 32 MiB 地址空间末端附近写入并读回测试字符串，通过 USART1 输出校验结果。 |
 
 ## 使用说明
 

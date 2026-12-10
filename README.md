@@ -29,6 +29,7 @@ Select a project name to open its English documentation.
 | 009 | [STM32H757XIH6 ADC1 Voltage Measurement Lab](009_ADC1_Voltage_Measurement/README.md) | Takes one ADC1 reading on PA1 at CM7 startup, converts it to a voltage, and periodically reports the result over USART1. |
 | 010 | [STM32H757XIH6 Independent Watchdog Timeout Reset Lab](010_IWDG_Timeout_Reset/README.md) | CM7 deliberately delays an IWDG1 refresh to trigger a watchdog reset and reports execution and restart over USART1. |
 | 011 | [STM32H757XIH6 RTC Calendar UART Logging Lab](011_RTC_Calendar_UART_Logging/README.md) | CM7 initializes the RTC calendar, converts the BCD date, time, and weekday, and reports them over USART1 about every three seconds. |
+| 012 | [STM32H757XIH6 I2C4 BL24C16F EEPROM Read/Write Lab](012_I2C4_BL24C16F_EEPROM_Read_Write/README.md) | At startup, CM7 writes four bytes to the BL24C16F EEPROM over I2C4, reads them back for comparison, and reports the result over USART1. |
 
 ## Usage
 

@@ -32,6 +32,7 @@
 | 012 | [STM32H757XIH6 I2C4 BL24C16F EEPROM 读写实验](012_I2C4_BL24C16F_EEPROM_Read_Write/README_zh.md) | CM7 启动时通过 I2C4 向 BL24C16F EEPROM 写入四个字节，读回比对并通过 USART1 报告结果。 |
 | 013 | [STM32H757XIH6 QSPI NOR Flash 读写校验实验](013_QSPI_NOR_Flash_Read_Write_Verify/README_zh.md) | CM7 通过 QUADSPI 识别外部 NOR Flash，在 32 MiB 地址空间末端附近写入并读回测试字符串，通过 USART1 输出校验结果。 |
 | 014 | [STM32H757XIH6 CM7 STOP 模式与 EXTI 按键唤醒实验](014_CM7_STOP_EXTI_Button_Wakeup/README_zh.md) | CM7 通过 PA8 按键中断进入和退出 D1 域 STOP，唤醒后恢复系统时钟和 USART1 日志。 |
+| 015 | [STM32H757XIH6 FMC SDRAM 32 MiB 内存测试实验](015_FMC_SDRAM_32MiB_Memory_Test/README_zh.md) | CM7 初始化 FMC Bank 2 的 SDRAM，依次检查数据线、地址混叠和全 32 MiB 读写，并通过 USART1 报告结果。 |
 
 ## 使用说明
 

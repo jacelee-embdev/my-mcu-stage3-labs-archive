@@ -32,6 +32,7 @@ Select a project name to open its English documentation.
 | 012 | [STM32H757XIH6 I2C4 BL24C16F EEPROM Read/Write Lab](012_I2C4_BL24C16F_EEPROM_Read_Write/README.md) | At startup, CM7 writes four bytes to the BL24C16F EEPROM over I2C4, reads them back for comparison, and reports the result over USART1. |
 | 013 | [STM32H757XIH6 QSPI NOR Flash Read/Write Verification Lab](013_QSPI_NOR_Flash_Read_Write_Verify/README.md) | CM7 identifies external NOR flash over QUADSPI, writes and reads back a test string near the end of a 32 MiB address space, and reports the result over USART1. |
 | 014 | [STM32H757XIH6 CM7 STOP Mode and EXTI Button Wakeup Lab](014_CM7_STOP_EXTI_Button_Wakeup/README.md) | CM7 uses PA8 button interrupts to enter and wake from D1-domain STOP mode, then restores the system clock and USART1 logging. |
+| 015 | [STM32H757XIH6 FMC SDRAM 32 MiB Memory Test Lab](015_FMC_SDRAM_32MiB_Memory_Test/README.md) | CM7 initializes SDRAM on FMC Bank 2, tests the data bus, address aliasing, and all 32 MiB, and reports the result over USART1. |
 
 ## Usage
 

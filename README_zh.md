@@ -35,6 +35,7 @@
 | 015 | [STM32H757XIH6 FMC SDRAM 32 MiB 内存测试实验](015_FMC_SDRAM_32MiB_Memory_Test/README_zh.md) | CM7 初始化 FMC Bank 2 的 SDRAM，依次检查数据线、地址混叠和全 32 MiB 读写，并通过 USART1 报告结果。 |
 | 016 | [STM32H757XIH6 CM4 到 CM7 的共享内存与 HSEM 通信实验](016_CM4_to_CM7_Shared_Memory_HSEM_IPC/README_zh.md) | CM4 约每秒写入一条共享内存消息并释放 HSEM 1，CM7 收到通知后校验标识，通过 USART1 输出序号和载荷。 |
 | 017 | [STM32H757XIH6 SDMMC2 接口 SD NAND 末块读写校验实验](017_SDMMC2_SDNAND_Last_Block_Read_Write_Verify/README_zh.md) | CM7 通过 SDMMC2 读取 SD NAND 容量，备份末个逻辑块，写入并回读校验 512 字节测试数据，随后尝试写回备份。 |
+| 018 | [STM32H757XIH6 SD NAND 上的 FatFs 文件与目录操作实验](018_SDNAND_FatFs_File_and_Directory_Tests/README_zh.md) | CM7 通过 SDMMC2 访问 SD NAND，运行 FatFs 卷挂载、文件读写、定位截断和目录遍历等九项测试，通过 USART1 报告结果。 |
 
 ## 使用说明
 

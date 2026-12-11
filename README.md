@@ -33,6 +33,7 @@ Select a project name to open its English documentation.
 | 013 | [STM32H757XIH6 QSPI NOR Flash Read/Write Verification Lab](013_QSPI_NOR_Flash_Read_Write_Verify/README.md) | CM7 identifies external NOR flash over QUADSPI, writes and reads back a test string near the end of a 32 MiB address space, and reports the result over USART1. |
 | 014 | [STM32H757XIH6 CM7 STOP Mode and EXTI Button Wakeup Lab](014_CM7_STOP_EXTI_Button_Wakeup/README.md) | CM7 uses PA8 button interrupts to enter and wake from D1-domain STOP mode, then restores the system clock and USART1 logging. |
 | 015 | [STM32H757XIH6 FMC SDRAM 32 MiB Memory Test Lab](015_FMC_SDRAM_32MiB_Memory_Test/README.md) | CM7 initializes SDRAM on FMC Bank 2, tests the data bus, address aliasing, and all 32 MiB, and reports the result over USART1. |
+| 016 | [STM32H757XIH6 CM4-to-CM7 IPC with Shared Memory and HSEM](016_CM4_to_CM7_Shared_Memory_HSEM_IPC/README.md) | CM4 writes a message to shared memory about once per second and releases HSEM 1 to notify CM7, which checks the identifier and logs the sequence number and payload over USART1. |
 
 ## Usage
 

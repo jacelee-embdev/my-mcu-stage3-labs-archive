@@ -10,6 +10,8 @@ This lab adds serial logging to the Cortex-M7 (CM7) side of a dual-core STM32H75
 
 ## Dual-core startup and log output
 
+In [`SystemClock_Config()`](CM7/Core/Src/main.c), CM7 uses the internal 64 MHz HSI oscillator to drive PLL1. The PLL settings give a SYSCLK and CM7 clock of 480 MHz (`64 MHz ÷ 4 × 60 ÷ 2`). The AHB prescaler divides this by two for a 240 MHz HCLK and CM4 clock. APB1 through APB4 each run at 120 MHz after a further division by two. USART1 uses the APB2 clock and runs at 115200 baud.
+
 1. CM4 enables notifications for hardware semaphore 0 (HSEM 0) and puts the D2 domain in Stop mode. CM7 waits for that state before initializing the HAL and configuring the system clock.
 2. CM7 takes and releases HSEM 0 to wake CM4. After the D2 domain wakes, CM7 initializes GPIO and USART1. CM7 calls `Error_Handler()` if either wait times out.
 3. In the GNU Arm build, `_write()` in the CM7 [`syscalls.c`](CM7/Core/Src/syscalls.c) passes each byte to `__io_putchar()` in [`usart.c`](CM7/Core/Src/usart.c). The function sends one byte at a time using the blocking `HAL_UART_Transmit()` call. Each log line ends with `\r\n`.
@@ -33,9 +35,9 @@ Open the lab directory in VS Code to use the `Build All`, `Build CM4`, or `Build
 
 ## Flash and observe the output
 
-1. Confirm that the board supplies the 25 MHz external clock expected by the HSE bypass configuration and that booting is enabled for both cores. Use SWD to program each image into its Flash region. If you program the images separately, preserve the first region when programming the second.
+1. Confirm that booting is enabled for both cores. Use SWD to program each image into its Flash region. If you program the images separately, preserve the first region when programming the second.
 2. Connect the board's USART1 TX (PA9) to RX on a 3.3 V USB-to-serial adapter and connect their grounds. PA10 is USART1 RX and can be left unconnected when observing the log. Set the serial terminal to 115200 baud, 8 data bits, no parity, one stop bit, and no hardware flow control.
-3. Open the terminal, reset the board, and let the firmware run. Expect one `[CM7] System Running...` line about every second. If output is missing, check the TX-to-RX connection and ground, confirm that both images were programmed and the external clock is running, and check that CM7 passed startup synchronization and the debugger resumed from `main`.
+3. Open the terminal, reset the board, and let the firmware run. Expect one `[CM7] System Running...` line about every second. If output is missing, check the TX-to-RX connection and ground, confirm that both images were programmed, and check that CM7 completed clock configuration and startup synchronization and the debugger resumed from `main`.
 
 ## License
 

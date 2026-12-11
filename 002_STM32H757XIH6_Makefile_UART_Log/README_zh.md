@@ -10,6 +10,8 @@
 
 ## 双核启动与日志路径
 
+CM7 在 [`SystemClock_Config()`](CM7/Core/Src/main.c) 中使用内部 64 MHz HSI 驱动 PLL1。按 `64 MHz ÷ 4 × 60 ÷ 2` 计算，SYSCLK 和 CM7 主频为 480 MHz。AHB 分频后，HCLK 和 CM4 主频为 240 MHz。APB1～APB4 再二分频至 120 MHz，USART1 使用 APB2 时钟，波特率为 115200。
+
 1. CM4 使能硬件信号量 0（HSEM 0）的通知，令 D2 域进入停止模式。CM7 等待 CM4 进入该状态，再初始化 HAL 和系统时钟。
 2. CM7 获取并释放 HSEM 0 以唤醒 CM4，确认 D2 域恢复后，初始化 GPIO 和 USART1。等待停止或唤醒超时都会进入 `Error_Handler()`。
 3. 在 GNU Arm 构建中，CM7 的 [`syscalls.c`](CM7/Core/Src/syscalls.c) 通过 `_write()` 逐字节调用 [`usart.c`](CM7/Core/Src/usart.c) 中的 `__io_putchar()`。该函数调用阻塞式 `HAL_UART_Transmit()` 发送单个字节，日志以 `\r\n` 换行。
@@ -33,9 +35,9 @@ make -C Makefile
 
 ## 烧录与观察
 
-1. 确认板卡为 STM32H757XIH6 提供与 HSE 旁路配置匹配的 25 MHz 外部时钟，并启用两个核心的启动。使用 SWD 将两份固件烧录到各自的 Flash 区域。分开烧录时，避免第二次擦除第一份固件所在的区域。
+1. 确认板卡已启用两个核心的启动。使用 SWD 将两份固件烧录到各自的 Flash 区域。分开烧录时，避免第二次擦除第一份固件所在的区域。
 2. 将板上的 USART1 TX（PA9）接到 3.3 V USB 转串口模块的 RX，并共地。PA10 为 USART1 RX，仅观察日志时可省去该引脚的连接。串口终端设为 `115200` 波特率、8 数据位、无校验、1 停止位、无硬件流控。
-3. 打开串口终端，复位板卡并让程序运行。终端应约每秒显示一行 `[CM7] System Running...`。若没有输出，先检查 TX/RX 接线和共地，再确认两个镜像均已烧录、外部时钟正常、CM7 已通过启动同步，以及调试器已从 `main` 继续运行。
+3. 打开串口终端，复位板卡并让程序运行。终端应约每秒显示一行 `[CM7] System Running...`。若没有输出，先检查 TX/RX 接线和共地，再确认两个镜像均已烧录、CM7 已完成时钟配置和启动同步，以及调试器已从 `main` 继续运行。
 
 ## 许可证
 

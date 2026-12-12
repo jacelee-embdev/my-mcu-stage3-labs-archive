@@ -38,6 +38,7 @@ Select a project name to open its English documentation.
 | 018 | [STM32H757XIH6 FatFs File and Directory Tests on SD NAND](018_SDNAND_FatFs_File_and_Directory_Tests/README.md) | CM7 accesses SD NAND over SDMMC2 and reports nine FatFs tests over USART1, including mounting, file readback, seeking, truncation, and directory listing. |
 | 019 | [STM32H757XIH6 USB FS CDC Virtual COM Port Line Echo](019_USB_FS_CDC_Virtual_COM_Port_Line_Echo/README.md) | CM7 enumerates as a USB FS CDC virtual COM port and echoes each CRLF-terminated line with its payload length in bytes. |
 | 020 | [STM32H757XIH6 USART1 Interrupt and Ring Buffer Echo Lab](020_USART1_Interrupt_Ring_Buffer_Echo/README.md) | CM7 receives bytes through USART1 interrupts, queues them in a ring buffer, and echoes them from the main loop. |
+| 021 | [STM32H757XIH6 JSON Parsing, Serialization, and USART1 Output Lab](021_JSON_Parse_Serialize_USART1_Output/README.md) | CM7 parses a built-in JSON sample, validates field types, builds and serializes a new object, and sends it over USART1. |
 
 ## Usage
 

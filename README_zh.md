@@ -38,6 +38,7 @@
 | 018 | [STM32H757XIH6 SD NAND 上的 FatFs 文件与目录操作实验](018_SDNAND_FatFs_File_and_Directory_Tests/README_zh.md) | CM7 通过 SDMMC2 访问 SD NAND，运行 FatFs 卷挂载、文件读写、定位截断和目录遍历等九项测试，通过 USART1 报告结果。 |
 | 019 | [STM32H757XIH6 USB FS CDC 虚拟串口行回显实验](019_USB_FS_CDC_Virtual_COM_Port_Line_Echo/README_zh.md) | CM7 枚举为 USB FS CDC 虚拟串口，接收以 CRLF 结尾的文本并回显原始数据和字节数。 |
 | 020 | [STM32H757XIH6 USART1 中断接收与环形缓冲区回显实验](020_USART1_Interrupt_Ring_Buffer_Echo/README_zh.md) | CM7 通过 USART1 中断逐字节接收，用环形缓冲区暂存，并在主循环中回显。 |
+| 021 | [STM32H757XIH6 JSON 解析、序列化与 USART1 输出实验](021_JSON_Parse_Serialize_USART1_Output/README_zh.md) | CM7 解析内置 JSON 样例，校验字段类型，构造并序列化新对象，通过 USART1 输出结果。 |
 
 ## 使用说明
 

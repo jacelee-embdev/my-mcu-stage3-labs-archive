@@ -39,6 +39,7 @@ Select a project name to open its English documentation.
 | 019 | [STM32H757XIH6 USB FS CDC Virtual COM Port Line Echo](019_USB_FS_CDC_Virtual_COM_Port_Line_Echo/README.md) | CM7 enumerates as a USB FS CDC virtual COM port and echoes each CRLF-terminated line with its payload length in bytes. |
 | 020 | [STM32H757XIH6 USART1 Interrupt and Ring Buffer Echo Lab](020_USART1_Interrupt_Ring_Buffer_Echo/README.md) | CM7 receives bytes through USART1 interrupts, queues them in a ring buffer, and echoes them from the main loop. |
 | 021 | [STM32H757XIH6 JSON Parsing, Serialization, and USART1 Output Lab](021_JSON_Parse_Serialize_USART1_Output/README.md) | CM7 parses a built-in JSON sample, validates field types, builds and serializes a new object, and sends it over USART1. |
+| 022 | [STM32H757XIH6 CM7 DTCM Function Execution Lab](022_CM7_DTCM_Function_Execution/README.md) | CM7 copies .RamFunc from Flash to DTCM at startup, reports function addresses over USART1, and calls a DTCM function to toggle the PB1 LED. |
 
 ## Usage
 

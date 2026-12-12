@@ -37,6 +37,7 @@
 | 017 | [STM32H757XIH6 SDMMC2 接口 SD NAND 末块读写校验实验](017_SDMMC2_SDNAND_Last_Block_Read_Write_Verify/README_zh.md) | CM7 通过 SDMMC2 读取 SD NAND 容量，备份末个逻辑块，写入并回读校验 512 字节测试数据，随后尝试写回备份。 |
 | 018 | [STM32H757XIH6 SD NAND 上的 FatFs 文件与目录操作实验](018_SDNAND_FatFs_File_and_Directory_Tests/README_zh.md) | CM7 通过 SDMMC2 访问 SD NAND，运行 FatFs 卷挂载、文件读写、定位截断和目录遍历等九项测试，通过 USART1 报告结果。 |
 | 019 | [STM32H757XIH6 USB FS CDC 虚拟串口行回显实验](019_USB_FS_CDC_Virtual_COM_Port_Line_Echo/README_zh.md) | CM7 枚举为 USB FS CDC 虚拟串口，接收以 CRLF 结尾的文本并回显原始数据和字节数。 |
+| 020 | [STM32H757XIH6 USART1 中断接收与环形缓冲区回显实验](020_USART1_Interrupt_Ring_Buffer_Echo/README_zh.md) | CM7 通过 USART1 中断逐字节接收，用环形缓冲区暂存，并在主循环中回显。 |
 
 ## 使用说明
 

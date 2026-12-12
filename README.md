@@ -37,6 +37,7 @@ Select a project name to open its English documentation.
 | 017 | [STM32H757XIH6 SD NAND Last-Block Write and Readback Verification over SDMMC2](017_SDMMC2_SDNAND_Last_Block_Read_Write_Verify/README.md) | CM7 reads SD NAND capacity over SDMMC2, backs up the last logical block, writes and verifies a 512-byte pattern, then attempts to restore the backup. |
 | 018 | [STM32H757XIH6 FatFs File and Directory Tests on SD NAND](018_SDNAND_FatFs_File_and_Directory_Tests/README.md) | CM7 accesses SD NAND over SDMMC2 and reports nine FatFs tests over USART1, including mounting, file readback, seeking, truncation, and directory listing. |
 | 019 | [STM32H757XIH6 USB FS CDC Virtual COM Port Line Echo](019_USB_FS_CDC_Virtual_COM_Port_Line_Echo/README.md) | CM7 enumerates as a USB FS CDC virtual COM port and echoes each CRLF-terminated line with its payload length in bytes. |
+| 020 | [STM32H757XIH6 USART1 Interrupt and Ring Buffer Echo Lab](020_USART1_Interrupt_Ring_Buffer_Echo/README.md) | CM7 receives bytes through USART1 interrupts, queues them in a ring buffer, and echoes them from the main loop. |
 
 ## Usage
 

@@ -41,6 +41,7 @@ Select a project name to open its English documentation.
 | 021 | [STM32H757XIH6 JSON Parsing, Serialization, and USART1 Output Lab](021_JSON_Parse_Serialize_USART1_Output/README.md) | CM7 parses a built-in JSON sample, validates field types, builds and serializes a new object, and sends it over USART1. |
 | 022 | [STM32H757XIH6 CM7 DTCM Function Execution Lab](022_CM7_DTCM_Function_Execution/README.md) | CM7 copies .RamFunc from Flash to DTCM at startup, reports function addresses over USART1, and calls a DTCM function to toggle the PB1 LED. |
 | 023 | [STM32H757XIH6 W5500 TCP Echo Server over SPI1 Lab](023_SPI1_W5500_TCP_Echo_Server/README.md) | CM7 controls the W5500 over SPI1, echoes TCP client data, and reports connection states and byte counts over USART1. |
+| 024 | [STM32H757XIH6 RS-485 Send and Receive over USART6 and LPUART1](024_USART6_LPUART1_RS485_Send_Receive/README.md) | CM7 uses GPIOs to control the direction of two RS-485 ports, sends periodic test bytes over USART6 by default, and offers a bidirectional verification mode. |
 
 ## Usage
 

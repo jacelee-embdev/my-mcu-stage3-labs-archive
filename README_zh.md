@@ -40,6 +40,7 @@
 | 020 | [STM32H757XIH6 USART1 中断接收与环形缓冲区回显实验](020_USART1_Interrupt_Ring_Buffer_Echo/README_zh.md) | CM7 通过 USART1 中断逐字节接收，用环形缓冲区暂存，并在主循环中回显。 |
 | 021 | [STM32H757XIH6 JSON 解析、序列化与 USART1 输出实验](021_JSON_Parse_Serialize_USART1_Output/README_zh.md) | CM7 解析内置 JSON 样例，校验字段类型，构造并序列化新对象，通过 USART1 输出结果。 |
 | 022 | [STM32H757XIH6 CM7 DTCM 函数执行实验](022_CM7_DTCM_Function_Execution/README_zh.md) | CM7 启动时将 Flash 中的 .RamFunc 复制到 DTCM，通过 USART1 对比函数地址，并调用 DTCM 中的函数翻转 PB1 LED。 |
+| 023 | [STM32H757XIH6 SPI1 驱动 W5500 实现 TCP 回显服务器实验](023_SPI1_W5500_TCP_Echo_Server/README_zh.md) | CM7 通过 SPI1 驱动 W5500，回显 TCP 客户端数据，通过 USART1 输出连接状态和收发字节数。 |
 
 ## 使用说明
 

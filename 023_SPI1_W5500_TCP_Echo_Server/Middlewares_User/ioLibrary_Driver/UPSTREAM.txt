@@ -1,0 +1,13 @@
+https://github.com/Wiznet/ioLibrary_Driver/tree/v3.2.0
+Commit: 9dd655dfe1047937066ace80832c63bfb5f1ab47
+W5500 Ethernet driver. STM32 callbacks are in Application/w5500_port.c.
+Local change in Ethernet/socket.c: removed the unused W5300 close workaround with its dummy address.
+Upstream SHA-256 for Ethernet/socket.c: 1821ba6e1014a70f628561865848af67ba9498ebd0b0a4e573bc01da7c012159
+Local SHA-256
+d448c16a1462be8d119ea3c1fbe29c982d854ab054e97da49906d20779a43ced  Ethernet/socket.c
+b0cbd52e43fd7eee338d2d5927bca2ebc82cf573b48a70e3d0e69ccb306094cc  Ethernet/socket.h
+ff3e8a38ac799292a978ecd2ef444783f684011b6214e7931ea42544e0c592dd  Ethernet/wizchip_conf.c
+a77b0a5e29493b8cf31894a92ebf00e6d91a0cddd557c0f3624ba6daddb7ea12  Ethernet/wizchip_conf.h
+7f20103015f42989147dfec4ee417b432d5dbcddbe226aa4399550434461a912  Ethernet/W5500/w5500.c
+63c693967d621fd1c9b066ba111f2353c1066074628b3d2b95449402a07eec38  Ethernet/W5500/w5500.h
+46e84589bfba66da6ca6d7659ad11727ec634479eb54377308c1c722d2f74523  license.txt

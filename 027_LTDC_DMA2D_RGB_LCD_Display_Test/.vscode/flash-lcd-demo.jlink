@@ -1,0 +1,5 @@
+loadfile "Makefile/CM4/build-lcd-demo/STM32H757XIH6_CM4.hex"
+loadfile "Makefile/CM7/build-lcd-demo/STM32H757XIH6_CM7.hex"
+r
+g
+exit

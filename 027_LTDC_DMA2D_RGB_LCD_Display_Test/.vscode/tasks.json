@@ -1,0 +1,60 @@
+
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build CM7",
+      "type": "process",
+      "command": "make",
+      "args": [
+        "-C",
+        "Makefile/CM7",
+        "LCD_DEMO=1",
+        "BUILD_DIR=build-lcd-demo",
+        "-j6"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Build CM4",
+      "type": "process",
+      "command": "make",
+      "args": [
+        "-C",
+        "Makefile/CM4",
+        "BUILD_DIR=build-lcd-demo",
+        "-j6"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Build All",
+      "dependsOrder": "sequence",
+      "dependsOn": ["Build CM7", "Build CM4"],
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Flash 027 LCD Demo (CM7 + CM4)",
+      "type": "process",
+      "command": "D:/SEGGER/JLink_V812g/JLink.exe",
+      "args": [
+        "-Device", "STM32H757XI_M7",
+        "-If", "SWD",
+        "-Speed", "4000",
+        "-AutoConnect", "1",
+        "-ExitOnError", "1",
+        "-NoGui", "1",
+        "-CommandFile", "${workspaceFolder}/.vscode/flash-lcd-demo.jlink"
+      ],
+      "dependsOn": "Build All",
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

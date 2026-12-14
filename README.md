@@ -42,6 +42,7 @@ Select a project name to open its English documentation.
 | 022 | [STM32H757XIH6 CM7 DTCM Function Execution Lab](022_CM7_DTCM_Function_Execution/README.md) | CM7 copies .RamFunc from Flash to DTCM at startup, reports function addresses over USART1, and calls a DTCM function to toggle the PB1 LED. |
 | 023 | [STM32H757XIH6 W5500 TCP Echo Server over SPI1 Lab](023_SPI1_W5500_TCP_Echo_Server/README.md) | CM7 controls the W5500 over SPI1, echoes TCP client data, and reports connection states and byte counts over USART1. |
 | 024 | [STM32H757XIH6 RS-485 Send and Receive over USART6 and LPUART1](024_USART6_LPUART1_RS485_Send_Receive/README.md) | CM7 uses GPIOs to control the direction of two RS-485 ports, sends periodic test bytes over USART6 by default, and offers a bidirectional verification mode. |
+| 025 | [STM32H757XIH6 Dual-Core USART1 Logging Template for CM7 and CM4](025_CM7_CM4_Shared_USART1_Logging/README.md) | CM7 initializes USART1, and both cores use HSEM 1 to send complete log lines over the same port, each prefixed with the core name. |
 
 ## Usage
 

@@ -42,6 +42,7 @@
 | 022 | [STM32H757XIH6 CM7 DTCM 函数执行实验](022_CM7_DTCM_Function_Execution/README_zh.md) | CM7 启动时将 Flash 中的 .RamFunc 复制到 DTCM，通过 USART1 对比函数地址，并调用 DTCM 中的函数翻转 PB1 LED。 |
 | 023 | [STM32H757XIH6 SPI1 驱动 W5500 实现 TCP 回显服务器实验](023_SPI1_W5500_TCP_Echo_Server/README_zh.md) | CM7 通过 SPI1 驱动 W5500，回显 TCP 客户端数据，通过 USART1 输出连接状态和收发字节数。 |
 | 024 | [STM32H757XIH6 USART6 与 LPUART1 的 RS-485 收发实验](024_USART6_LPUART1_RS485_Send_Receive/README_zh.md) | CM7 用 GPIO 切换两路 RS-485 的收发方向，默认由 USART6 周期发送测试字节，可切换到两路双向收发校验。 |
+| 025 | [STM32H757XIH6 CM7 与 CM4 共用 USART1 日志模板](025_CM7_CM4_Shared_USART1_Logging/README_zh.md) | CM7 初始化 USART1，CM7 和 CM4 通过 HSEM 1 互斥访问同一串口，分别输出带核名的完整日志行。 |
 
 ## 使用说明
 

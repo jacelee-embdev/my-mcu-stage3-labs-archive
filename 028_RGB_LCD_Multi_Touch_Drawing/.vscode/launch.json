@@ -1,0 +1,27 @@
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "028 RGB Touch (CM7 + CM4)",
+      "type": "cortex-debug",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+
+      "servertype": "jlink",
+      "serverpath": "D:/SEGGER/JLink_V812g/JLinkGDBServerCL.exe",
+      "gdbPath": "arm-none-eabi-gdb",
+
+      "device": "STM32H757XI_M7",
+      "interface": "swd",
+
+      "executable": "${workspaceFolder}/Makefile/CM7/build-lcd-demo/STM32H757XIH6_CM7.elf",
+      "loadFiles": [
+        "${workspaceFolder}/Makefile/CM4/build-lcd-demo/STM32H757XIH6_CM4.hex",
+        "${workspaceFolder}/Makefile/CM7/build-lcd-demo/STM32H757XIH6_CM7.hex"
+      ],
+      "preLaunchTask": "Build All",
+      "runToEntryPoint": "main"
+    }
+  ]
+}

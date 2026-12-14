@@ -46,6 +46,7 @@
 | 026 | [STM32H757XIH6 FDCAN1 与 FDCAN2 经典 CAN 请求应答实验](026_FDCAN1_FDCAN2_Classic_CAN_Request_Reply/README_zh.md) | CM7 通过 FDCAN1 每秒发送一次请求，CM4 通过 FDCAN2 校验并原样回传 8 字节载荷，CM7 比对应答后通过 USART1 输出结果。 |
 | 027 | [STM32H757XIH6 LTDC 与 DMA2D 驱动 RGB 液晶屏显示测试](027_LTDC_DMA2D_RGB_LCD_Display_Test/README_zh.md) | CM7 使用 LTDC 驱动 800 × 480 的 RGB 液晶屏，通过 DMA2D 填充外部 SDRAM 中的帧缓冲区，循环显示纯色、彩条、横竖屏网格和文字。 |
 | 028 | [STM32H757XIH6 RGB 液晶屏多点触摸画板实验](028_RGB_LCD_Multi_Touch_Drawing/README_zh.md) | CM7 通过软件 I²C 轮询电容触摸控制器，在 800 × 480 的 RGB 液晶屏上用红线绘制单指或多指滑动轨迹。 |
+| 029 | [STM32H757XIH6 LVGL RGB 液晶屏触摸动效实验](029_LVGL_RGB_LCD_Touch_Animation/README_zh.md) | CM7 在 800 × 480 的 RGB 液晶屏上运行 LVGL 9.3.0，用触摸开关、模式按钮和速度滑块控制轨迹小球与呼吸灯。 |
 
 ## 使用说明
 

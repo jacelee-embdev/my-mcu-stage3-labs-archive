@@ -47,6 +47,7 @@ Select a project name to open its English documentation.
 | 027 | [STM32H757XIH6 RGB LCD Display Test with LTDC and DMA2D](027_LTDC_DMA2D_RGB_LCD_Display_Test/README.md) | CM7 drives an 800 × 480 RGB LCD through LTDC and uses DMA2D to fill a frame buffer in external SDRAM, cycling through solid colors, color bars, landscape and portrait grids, and text. |
 | 028 | [STM32H757XIH6 Multi-Touch Drawing on an RGB LCD](028_RGB_LCD_Multi_Touch_Drawing/README.md) | CM7 polls a capacitive touch controller over software I²C and draws red strokes on an 800 × 480 RGB LCD as one or more fingers move across the screen. |
 | 029 | [STM32H757XIH6 LVGL Touch Animations on an RGB LCD](029_LVGL_RGB_LCD_Touch_Animation/README.md) | CM7 runs LVGL 9.3.0 on an 800 × 480 RGB LCD and uses touch switches, mode buttons, and a speed slider to control a moving ball and a breathing-light effect. |
+| 030 | [STM32H757XIH6 Internal Flash Erase, Write, and Readback Verification](030_Internal_Flash_Erase_Write_Read_Verify/README.md) | After startup checks pass, CM7 erases sector 7 of internal Flash Bank 1 (128 KiB), writes and verifies the first 32 bytes, and reports each word comparison over USART1. |
 
 ## Usage
 

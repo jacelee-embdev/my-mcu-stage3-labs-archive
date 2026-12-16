@@ -47,6 +47,7 @@
 | 027 | [STM32H757XIH6 LTDC 与 DMA2D 驱动 RGB 液晶屏显示测试](027_LTDC_DMA2D_RGB_LCD_Display_Test/README_zh.md) | CM7 使用 LTDC 驱动 800 × 480 的 RGB 液晶屏，通过 DMA2D 填充外部 SDRAM 中的帧缓冲区，循环显示纯色、彩条、横竖屏网格和文字。 |
 | 028 | [STM32H757XIH6 RGB 液晶屏多点触摸画板实验](028_RGB_LCD_Multi_Touch_Drawing/README_zh.md) | CM7 通过软件 I²C 轮询电容触摸控制器，在 800 × 480 的 RGB 液晶屏上用红线绘制单指或多指滑动轨迹。 |
 | 029 | [STM32H757XIH6 LVGL RGB 液晶屏触摸动效实验](029_LVGL_RGB_LCD_Touch_Animation/README_zh.md) | CM7 在 800 × 480 的 RGB 液晶屏上运行 LVGL 9.3.0，用触摸开关、模式按钮和速度滑块控制轨迹小球与呼吸灯。 |
+| 030 | [STM32H757XIH6 片内 Flash 擦除、写入与读回校验实验](030_Internal_Flash_Erase_Write_Read_Verify/README_zh.md) | CM7 每次启动通过检查后擦除片内 Flash Bank 1 的第 7 扇区（128 KiB），写入并读回校验前 32 字节，通过 USART1 输出逐字比对结果。 |
 
 ## 使用说明
 

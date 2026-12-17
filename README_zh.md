@@ -48,6 +48,7 @@
 | 028 | [STM32H757XIH6 RGB 液晶屏多点触摸画板实验](028_RGB_LCD_Multi_Touch_Drawing/README_zh.md) | CM7 通过软件 I²C 轮询电容触摸控制器，在 800 × 480 的 RGB 液晶屏上用红线绘制单指或多指滑动轨迹。 |
 | 029 | [STM32H757XIH6 LVGL RGB 液晶屏触摸动效实验](029_LVGL_RGB_LCD_Touch_Animation/README_zh.md) | CM7 在 800 × 480 的 RGB 液晶屏上运行 LVGL 9.3.0，用触摸开关、模式按钮和速度滑块控制轨迹小球与呼吸灯。 |
 | 030 | [STM32H757XIH6 片内 Flash 擦除、写入与读回校验实验](030_Internal_Flash_Erase_Write_Read_Verify/README_zh.md) | CM7 每次启动通过检查后擦除片内 Flash Bank 1 的第 7 扇区（128 KiB），写入并读回校验前 32 字节，通过 USART1 输出逐字比对结果。 |
+| 031 | [STM32H757XIH6 CM7 Bootloader 跳转到 APP 实验](031_CM7_Bootloader_Jump_to_APP/README_zh.md) | CM7 Bootloader 检查应用的初始栈指针和复位向量后跳转到 CM7 APP，后者唤醒 CM4，双核通过 USART1 输出运行日志。 |
 
 ## 使用说明
 
